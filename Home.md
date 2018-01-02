@@ -1,0 +1,1 @@
+<b>Cubism.js</b>是D3可视化时间轴的一个插件。使用Cubism去创建更好的实时白板，从Graphite, Cube或者其他源拉取数据。Cubism是Apache License。
